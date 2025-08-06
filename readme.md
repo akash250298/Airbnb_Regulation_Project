@@ -17,29 +17,16 @@ This project provides an in-depth examination of trends in Airbnb listings and p
 ---
 ## Project Link
 
-[AirBnB Impact of Regulations](https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/AirBnB_regulation_impact.ipynb)
+[AirBnB Impact of Regulations](https://github.com/akash250298/Airbnb_Regulation_Project/blob/main/airbnb_project.ipynb)
 
 ## 🛠️ Tools Used
 
-<div style="display: flex; align-items: center; justify-content: center; gap: 30px; background-color: #f5f5f5; padding: 15px; border-radius: 10px; flex-wrap: wrap;">
+- *Python (Jupyter Notebook)* – Interactive environment for analysis and prototyping  
+- *Pandas* – Data manipulation and cleaning  
+- *NumPy* – Numeric operations and array processing  
+- *Matplotlib* – Primary visualization library for charts and plots  
+- *Seaborn* – Statistical data visualization built on Matplotlib
 
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/Jupyter.svg?raw=true" alt="Jupyter Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/pandas.png?raw=true" alt="Pandas Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/numpy.png?raw=true" alt="NumPy Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/matplotlib.png?raw=true" alt="Matplotlib Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/seaborn.svg?raw=true" alt="Seaborn Logo" width="120"/>
-
-</div>
-
-<br>
-
-Analysis was performed using:
-
-- Python (Jupyter Notebook)
-- Pandas & NumPy for data manipulation
-- Matplotlib & Seaborn for robust visualizations
-
----
 
 ## 📁 Dataset
 
